@@ -1,9 +1,9 @@
-# fly.toml app configuration file generated for docker-hugo on 2026-12-28T20:26:37Z
+# fly.toml app configuration file generated for dock on 2026-12-28T20:37:13Z
 #
 # See https://docs.fly.io/reference/configuration for information about how to use this file.
 #
 
-app = 'docker-hugo'
+app = 'dock'
 primary_region = 'iad'
 
 [build]
